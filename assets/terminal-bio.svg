@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 370" width="1000" height="370" role="img" aria-label="Mithlesh Rana Terminal Bio Card">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="60%" stop-color="#09101E"/>
+      <stop offset="100%" stop-color="#0B1426"/>
+    </linearGradient>
+
+    <linearGradient id="termHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1526"/>
+      <stop offset="50%" stop-color="#101B30"/>
+      <stop offset="100%" stop-color="#0D1526"/>
+    </linearGradient>
+
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00FF9C" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#00FF9C" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <filter id="glowSoft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="termClip">
+      <rect x="2" y="2" width="996" height="366" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#termClip)">
+    <!-- Terminal Background -->
+    <rect x="0" y="0" width="1000" height="370" fill="url(#termBg)"/>
+
+    <!-- Subtle Corner Glow -->
+    <circle cx="90" cy="70" r="140" fill="#00FF9C" opacity="0.04"/>
+    <circle cx="910" cy="310" r="160" fill="#00E5FF" opacity="0.05"/>
+
+    <!-- Top Window Bar -->
+    <rect x="0" y="0" width="1000" height="40" fill="url(#termHeader)"/>
+    <line x1="0" y1="40" x2="1000" y2="40" stroke="#00FF9C" stroke-width="1" stroke-opacity="0.28"/>
+
+    <!-- macOS / Linux Window Controls -->
+    <circle cx="26" cy="20" r="6" fill="#FF5F56"/>
+    <circle cx="48" cy="20" r="6" fill="#FFBD2E"/>
+    <circle cx="70" cy="20" r="6" fill="#27C93F"/>
+
+    <!-- Window Title -->
+    <text x="500" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="13" font-weight="600" fill="#94A3B8">
+      mithlesh@kali: ~/security-profile — zsh
+    </text>
+
+    <!-- Live Status Pill -->
+    <g>
+      <circle cx="888" cy="20" r="4" fill="#00FF9C" filter="url(#glowSoft)">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="900" y="24" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700" fill="#00FF9C">
+        ONLINE
+      </text>
+    </g>
+
+    <!-- Terminal Body -->
+    <g font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="13.5">
+      <!-- Command Prompt 1 -->
+      <text x="28" y="72">
+        <tspan fill="#00FF9C" font-weight="700">┌──(</tspan><tspan fill="#00E5FF" font-weight="700">mithlesh㉿kali</tspan><tspan fill="#00FF9C" font-weight="700">)-[</tspan><tspan fill="#E2E8F0">~/security-profile</tspan><tspan fill="#00FF9C" font-weight="700">]</tspan>
+      </text>
+      <text x="28" y="94">
+        <tspan fill="#00FF9C" font-weight="700">└─$ </tspan><tspan fill="#F8FAFC">cat operator_manifest.yml</tspan>
+      </text>
+
+      <!-- Subtle Divider -->
+      <line x1="28" y1="108" x2="972" y2="108" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 4"/>
+
+      <!-- Manifest Key-Value Lines -->
+      <text x="28" y="134">
+        <tspan fill="#00FF9C" font-weight="700">operator     </tspan><tspan fill="#64748B">│ </tspan><tspan fill="#F8FAFC" font-weight="600">Mithlesh Rana</tspan><tspan fill="#94A3B8"> (</tspan><tspan fill="#00E5FF">@cr4ckm4st3r450</tspan><tspan fill="#94A3B8"> // </tspan><tspan fill="#00FF9C">@404.FEELINGS</tspan><tspan fill="#94A3B8">)</tspan>
+      </text>
+
+      <text x="28" y="160">
+        <tspan fill="#00FF9C" font-weight="700">education    </tspan><tspan fill="#64748B">│ </tspan><tspan fill="#C9D1D9">BCA @ </tspan><tspan fill="#00E5FF" font-weight="600">Parul University</tspan><tspan fill="#94A3B8"> — Cybersecurity &amp; Software Engineering</tspan>
+      </text>
+
+      <text x="28" y="186">
+        <tspan fill="#00FF9C" font-weight="700">focus_areas  </tspan><tspan fill="#64748B">│ </tspan><tspan fill="#C9D1D9">Ethical Hacking • Penetration Testing • OSINT</tspan>
+      </text>
+      <text x="28" y="207">
+        <tspan fill="#00FF9C" font-weight="700">             </tspan><tspan fill="#64748B">│ </tspan><tspan fill="#C9D1D9">Web App Security • Network Security • DFIR</tspan>
+      </text>
+
+      <text x="28" y="233">
+        <tspan fill="#00FF9C" font-weight="700">flagships    </tspan><tspan fill="#64748B">│ </tspan><tspan fill="#00E5FF" font-weight="700">cyber-insta-cdn</tspan><tspan fill="#64748B"> → </tspan><tspan fill="#C9D1D9">Automated zero-cost cybersecurity carousel publisher</tspan>
+      </text>
+      <text x="28" y="254">
+        <tspan fill="#00FF9C" font-weight="700">             </tspan><tspan fill="#64748B">│ </tspan><tspan fill="#00E5FF" font-weight="700">CyberGuard AI</tspan><tspan fill="#64748B">   → </tspan><tspan fill="#C9D1D9">Full-stack AI security &amp; threat analysis platform</tspan>
+      </text>
+      <text x="28" y="275">
+        <tspan fill="#00FF9C" font-weight="700">             </tspan><tspan fill="#64748B">│ </tspan><tspan fill="#00E5FF" font-weight="700">Sec Portfolio</tspan><tspan fill="#64748B">   → </tspan><tspan fill="#C9D1D9">Personal React &amp; Tailwind CSS security portfolio</tspan>
+      </text>
+
+      <text x="28" y="301">
+        <tspan fill="#00FF9C" font-weight="700">lab_stack    </tspan><tspan fill="#64748B">│ </tspan><tspan fill="#F8FAFC">Kali Linux</tspan><tspan fill="#00FF9C"> · </tspan><tspan fill="#F8FAFC">Parrot OS</tspan><tspan fill="#00FF9C"> · </tspan><tspan fill="#F8FAFC">VMware</tspan><tspan fill="#00FF9C"> · </tspan><tspan fill="#F8FAFC">Docker</tspan><tspan fill="#00FF9C"> · </tspan><tspan fill="#F8FAFC">VS Code</tspan>
+      </text>
+
+      <!-- Active Prompt with Blinking Cursor & Pulsing Execution Tag -->
+      <line x1="28" y1="319" x2="972" y2="319" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 4"/>
+
+      <text x="28" y="346">
+        <tspan fill="#00FF9C" font-weight="700">└─$ </tspan><tspan fill="#00E5FF">./run_recon.sh</tspan><tspan fill="#94A3B8"> --mode=ethical --status=</tspan><tspan fill="#00FF9C">READY</tspan>
+      </text>
+
+      <!-- Blinking Block Cursor -->
+      <rect x="424" y="333" width="9" height="16" rx="1.5" fill="#00FF9C" filter="url(#glowSoft)">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.05s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Animated Telemetry Bar on Bottom Right -->
+      <g>
+        <text x="772" y="345" font-size="11" fill="#64748B">[</text>
+        <rect x="782" y="337" width="130" height="8" rx="4" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+        <rect x="784" y="339" width="38" height="4" rx="2" fill="#00FF9C">
+          <animate attributeName="x" values="784;872;784" dur="3.4s" repeatCount="indefinite"/>
+        </rect>
+        <text x="918" y="345" font-size="11" fill="#00E5FF">ACTIVE</text>
+        <text x="964" y="345" font-size="11" fill="#64748B">]</text>
+      </g>
+    </g>
+
+    <!-- Subtle Animated Border Sweep -->
+    <rect x="2" y="2" width="996" height="366" rx="14" fill="none" stroke="url(#termBorder)" stroke-width="1.5" opacity="0.72"/>
+  </g>
+</svg>

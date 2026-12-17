@@ -1,0 +1,335 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Mithlesh Rana — Aspiring Security Analyst, Ethical Hacker, Builder">
+  <defs>
+    <!-- Deep Dark Navy Background -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#091122"/>
+    </linearGradient>
+
+    <!-- Ambient Cyber Glows -->
+    <radialGradient id="glowCenter" cx="42%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#00FF9C" stop-opacity="0.14"/>
+      <stop offset="45%" stop-color="#00E5FF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowRadar" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#00FF9C" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Border & Accent Gradients -->
+    <linearGradient id="neonBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF9C" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#00FF9C" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <linearGradient id="titleFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#E2FFF5"/>
+      <stop offset="100%" stop-color="#9EFCE0"/>
+    </linearGradient>
+
+    <linearGradient id="gridFadeBottom" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00FF9C" stop-opacity="0.06"/>
+      <stop offset="40%" stop-color="#00E5FF" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#00FF9C" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <linearGradient id="gridFadeTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.03"/>
+    </linearGradient>
+
+    <linearGradient id="radarSweep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00FF9C" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF9C" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00E5FF" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#00FF9C" stop-opacity="0.55"/>
+      <stop offset="75%" stop-color="#00E5FF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00FF9C" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Neon Filters -->
+    <filter id="neonGreen" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="blur1"/>
+      <feGaussianBlur stdDeviation="10" result="blur2"/>
+      <feMerge>
+        <feMergeNode in="blur2"/>
+        <feMergeNode in="blur1"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="neonCyan" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Subtle CRT Scanline Pattern -->
+    <pattern id="crtLines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" fill-opacity="0.24"/>
+    </pattern>
+
+    <!-- Clip Paths -->
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="320" rx="14"/>
+    </clipPath>
+
+    <clipPath id="floorClip">
+      <rect x="0" y="210" width="1200" height="110"/>
+    </clipPath>
+
+    <clipPath id="ceilingClip">
+      <rect x="0" y="0" width="1200" height="68"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Background -->
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+    <ellipse cx="480" cy="155" rx="440" ry="150" fill="url(#glowCenter)">
+      <animate attributeName="opacity" values="0.85;1;0.85" dur="5s" repeatCount="indefinite"/>
+    </ellipse>
+    <circle cx="1015" cy="160" r="145" fill="url(#glowRadar)">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="4s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Top Perspective Ceiling Grid -->
+    <g clip-path="url(#ceilingClip)" stroke="url(#gridFadeTop)" stroke-width="1">
+      <line x1="600" y1="145" x2="-320" y2="0"/>
+      <line x1="600" y1="145" x2="-120" y2="0"/>
+      <line x1="600" y1="145" x2="80" y2="0"/>
+      <line x1="600" y1="145" x2="260" y2="0"/>
+      <line x1="600" y1="145" x2="430" y2="0"/>
+      <line x1="600" y1="145" x2="600" y2="0"/>
+      <line x1="600" y1="145" x2="770" y2="0"/>
+      <line x1="600" y1="145" x2="940" y2="0"/>
+      <line x1="600" y1="145" x2="1120" y2="0"/>
+      <line x1="600" y1="145" x2="1320" y2="0"/>
+      <line x1="600" y1="145" x2="1520" y2="0"/>
+      <line x1="0" y1="18" x2="1200" y2="18" stroke-opacity="0.35"/>
+      <line x1="0" y1="42" x2="1200" y2="42" stroke-opacity="0.22"/>
+      <line x1="0" y1="67" x2="1200" y2="67" stroke-opacity="0.16"/>
+    </g>
+
+    <!-- Bottom 3D Perspective Wireframe Floor -->
+    <g clip-path="url(#floorClip)">
+      <!-- Horizon Glow Line -->
+      <line x1="0" y1="211" x2="1200" y2="211" stroke="#00E5FF" stroke-width="1.2" stroke-opacity="0.45"/>
+
+      <!-- Perspective Radial Rays from Vanishing Point (600, 145) -->
+      <g stroke="url(#gridFadeBottom)" stroke-width="1">
+        <line x1="600" y1="145" x2="-480" y2="320"/>
+        <line x1="600" y1="145" x2="-260" y2="320"/>
+        <line x1="600" y1="145" x2="-60" y2="320"/>
+        <line x1="600" y1="145" x2="120" y2="320"/>
+        <line x1="600" y1="145" x2="290" y2="320"/>
+        <line x1="600" y1="145" x2="450" y2="320"/>
+        <line x1="600" y1="145" x2="600" y2="320"/>
+        <line x1="600" y1="145" x2="750" y2="320"/>
+        <line x1="600" y1="145" x2="910" y2="320"/>
+        <line x1="600" y1="145" x2="1080" y2="320"/>
+        <line x1="600" y1="145" x2="1260" y2="320"/>
+        <line x1="600" y1="145" x2="1460" y2="320"/>
+        <line x1="600" y1="145" x2="1680" y2="320"/>
+      </g>
+
+      <!-- Animated Scrolling Depth Horizontals -->
+      <g stroke="#00FF9C" stroke-width="1">
+        <line x1="0" y1="212" x2="1200" y2="212">
+          <animate attributeName="y1" values="210;222;242;274;320" dur="3.6s" repeatCount="indefinite"/>
+          <animate attributeName="y2" values="210;222;242;274;320" dur="3.6s" repeatCount="indefinite"/>
+          <animate attributeName="stroke-opacity" values="0.06;0.2;0.38;0.55;0.7" dur="3.6s" repeatCount="indefinite"/>
+        </line>
+        <line x1="0" y1="230" x2="1200" y2="230">
+          <animate attributeName="y1" values="210;222;242;274;320" dur="3.6s" begin="-0.9s" repeatCount="indefinite"/>
+          <animate attributeName="y2" values="210;222;242;274;320" dur="3.6s" begin="-0.9s" repeatCount="indefinite"/>
+          <animate attributeName="stroke-opacity" values="0.06;0.2;0.38;0.55;0.7" dur="3.6s" begin="-0.9s" repeatCount="indefinite"/>
+        </line>
+        <line x1="0" y1="255" x2="1200" y2="255">
+          <animate attributeName="y1" values="210;222;242;274;320" dur="3.6s" begin="-1.8s" repeatCount="indefinite"/>
+          <animate attributeName="y2" values="210;222;242;274;320" dur="3.6s" begin="-1.8s" repeatCount="indefinite"/>
+          <animate attributeName="stroke-opacity" values="0.06;0.2;0.38;0.55;0.7" dur="3.6s" begin="-1.8s" repeatCount="indefinite"/>
+        </line>
+        <line x1="0" y1="288" x2="1200" y2="288">
+          <animate attributeName="y1" values="210;222;242;274;320" dur="3.6s" begin="-2.7s" repeatCount="indefinite"/>
+          <animate attributeName="y2" values="210;222;242;274;320" dur="3.6s" begin="-2.7s" repeatCount="indefinite"/>
+          <animate attributeName="stroke-opacity" values="0.06;0.2;0.38;0.55;0.7" dur="3.6s" begin="-2.7s" repeatCount="indefinite"/>
+        </line>
+      </g>
+    </g>
+
+    <!-- Left 3D Floating Wireframe Isometric Cube -->
+    <g transform="translate(108, 160)" opacity="0.55">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,-7;0,7;0,-7" dur="5.5s" repeatCount="indefinite"/>
+        <!-- Outer Isometric Hexagon -->
+        <polygon points="0,-54 47,-27 47,27 0,54 -47,27 -47,-27" fill="#00E5FF" fill-opacity="0.04" stroke="#00E5FF" stroke-width="1.3"/>
+        <!-- Cube Depth Edges -->
+        <polyline points="-47,-27 0,0 47,-27" fill="none" stroke="#00FF9C" stroke-width="1.2" stroke-opacity="0.75"/>
+        <line x1="0" y1="0" x2="0" y2="54" stroke="#00FF9C" stroke-width="1.2" stroke-opacity="0.75"/>
+        <!-- Inner Rotating Octa-Core -->
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="14s" repeatCount="indefinite"/>
+          <polygon points="0,-24 21,0 0,24 -21,0" fill="none" stroke="#00FF9C" stroke-width="1.1" stroke-dasharray="4 3"/>
+        </g>
+        <circle cx="0" cy="0" r="4" fill="#00FF9C" filter="url(#neonGreen)">
+          <animate attributeName="r" values="3.5;5;3.5" dur="2.2s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+    </g>
+
+    <!-- Ambient Floating Data Particles -->
+    <g fill="#00FF9C">
+      <circle cx="230" cy="82" r="1.6" opacity="0.6">
+        <animate attributeName="cy" values="82;66;82" dur="4.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="810" cy="96" r="1.8" fill="#00E5FF" opacity="0.65">
+        <animate attributeName="cy" values="96;112;96" dur="5.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="760" cy="235" r="1.5" opacity="0.55">
+        <animate attributeName="cy" values="235;220;235" dur="3.9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="290" cy="238" r="1.7" fill="#00E5FF" opacity="0.5">
+        <animate attributeName="cy" values="238;250;238" dur="4.7s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Center-Left Hero Typography (Floating 3D/8D Depth Layers) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-3.5;0,3.5;0,-3.5" dur="4.8s" repeatCount="indefinite"/>
+
+      <!-- Depth Shadow Layer 2 (Cyan Parallax) -->
+      <text x="485" y="148" text-anchor="middle" font-family="'Orbitron', 'Segoe UI', system-ui, sans-serif" font-size="56" font-weight="900" letter-spacing="6" fill="#00E5FF" opacity="0.28">
+        MITHLESH RANA
+        <animate attributeName="x" values="485;489;482;485;485" keyTimes="0;0.03;0.06;0.09;1" dur="6s" repeatCount="indefinite"/>
+      </text>
+
+      <!-- Depth Shadow Layer 1 (Neon Emerald) -->
+      <text x="482" y="145" text-anchor="middle" font-family="'Orbitron', 'Segoe UI', system-ui, sans-serif" font-size="56" font-weight="900" letter-spacing="6" fill="#00FF9C" opacity="0.48">
+        MITHLESH RANA
+      </text>
+
+      <!-- Glitch Micro-Slice Ghost Layer -->
+      <text x="480" y="143" text-anchor="middle" font-family="'Orbitron', 'Segoe UI', system-ui, sans-serif" font-size="56" font-weight="900" letter-spacing="6" fill="#00FF9C" opacity="0">
+        MITHLESH RANA
+        <animate attributeName="opacity" values="0;0;0.45;0;0.25;0;0" keyTimes="0;0.74;0.755;0.77;0.785;0.80;1" dur="5.5s" repeatCount="indefinite"/>
+        <animate attributeName="x" values="480;480;473;486;480" keyTimes="0;0.74;0.76;0.78;1" dur="5.5s" repeatCount="indefinite"/>
+      </text>
+
+      <!-- Main Glowing Title -->
+      <text x="480" y="143" text-anchor="middle" font-family="'Orbitron', 'Segoe UI', system-ui, sans-serif" font-size="56" font-weight="900" letter-spacing="6" fill="url(#titleFill)" filter="url(#neonGreen)">
+        MITHLESH RANA
+      </text>
+
+      <!-- Animated Neon Divider Beam -->
+      <rect x="240" y="160" width="480" height="2" rx="1" fill="#00FF9C" opacity="0.35"/>
+      <rect x="240" y="159.5" width="120" height="3" rx="1.5" fill="#00E5FF" filter="url(#neonCyan)">
+        <animate attributeName="x" values="240;600;240" dur="4.2s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Subtitle -->
+      <text x="480" y="190" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="16" font-weight="600" letter-spacing="1.6" fill="#00E5FF" filter="url(#neonCyan)">
+        Aspiring Security Analyst // Ethical Hacker // Builder
+      </text>
+    </g>
+
+    <!-- Right-Side Radar, Pulse Rings & Orbiting Status Dots -->
+    <g>
+      <!-- Concentric Radar Rings -->
+      <circle cx="1015" cy="160" r="102" fill="none" stroke="#00E5FF" stroke-width="1" stroke-opacity="0.32" stroke-dasharray="6 5"/>
+      <circle cx="1015" cy="160" r="74" fill="none" stroke="#00FF9C" stroke-width="1" stroke-opacity="0.38"/>
+      <circle cx="1015" cy="160" r="46" fill="none" stroke="#00E5FF" stroke-width="0.9" stroke-opacity="0.3" stroke-dasharray="3 4"/>
+      <circle cx="1015" cy="160" r="18" fill="#00FF9C" fill-opacity="0.08" stroke="#00FF9C" stroke-width="1.2"/>
+
+      <!-- Crosshairs -->
+      <line x1="905" y1="160" x2="1125" y2="160" stroke="#00FF9C" stroke-width="0.8" stroke-opacity="0.28"/>
+      <line x1="1015" y1="50" x2="1015" y2="270" stroke="#00FF9C" stroke-width="0.8" stroke-opacity="0.28"/>
+
+      <!-- Expanding Pulse Rings -->
+      <circle cx="1015" cy="160" r="18" fill="none" stroke="#00FF9C" stroke-width="1.6">
+        <animate attributeName="r" values="18;104" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.85;0" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1015" cy="160" r="18" fill="none" stroke="#00E5FF" stroke-width="1.2">
+        <animate attributeName="r" values="18;104" dur="3.2s" begin="-1.6s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.7;0" dur="3.2s" begin="-1.6s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Rotating Radar Sweep Wedge -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 1015 160" to="360 1015 160" dur="4.8s" repeatCount="indefinite"/>
+        <path d="M1015,160 L1015,58 A102,102 0 0,1 1103,109 Z" fill="url(#radarSweep)"/>
+        <line x1="1015" y1="160" x2="1015" y2="58" stroke="#00FF9C" stroke-width="1.6" stroke-opacity="0.85"/>
+      </g>
+
+      <!-- Orbiting Status Dot 1 (Outer Clockwise) -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 1015 160" to="360 1015 160" dur="7s" repeatCount="indefinite"/>
+        <circle cx="1015" cy="58" r="4.5" fill="#00FF9C" filter="url(#neonGreen)"/>
+        <circle cx="1001" cy="59" r="2.2" fill="#00FF9C" opacity="0.45"/>
+      </g>
+
+      <!-- Orbiting Status Dot 2 (Inner Counter-Clockwise) -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360 1015 160" to="0 1015 160" dur="5.2s" repeatCount="indefinite"/>
+        <circle cx="1089" cy="160" r="4" fill="#00E5FF" filter="url(#neonCyan)"/>
+        <circle cx="1088" cy="172" r="2" fill="#00E5FF" opacity="0.45"/>
+      </g>
+
+      <!-- Radar Target Blips -->
+      <circle cx="1055" cy="122" r="3" fill="#00FF9C">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="972" cy="198" r="2.8" fill="#00E5FF">
+        <animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.4s" begin="-1.2s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Center Node -->
+      <circle cx="1015" cy="160" r="5" fill="#00FF9C" filter="url(#neonGreen)"/>
+
+      <!-- Radar Telemetry Tag -->
+      <text x="1015" y="286" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#00FF9C" opacity="0.8">
+        RADAR // ACTIVE · 360°
+      </text>
+    </g>
+
+    <!-- HUD Telemetry Headers & Corner Brackets -->
+    <g font-family="'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="1.2">
+      <circle cx="34" cy="28" r="4" fill="#00FF9C" filter="url(#neonGreen)">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="46" y="32" fill="#00FF9C" opacity="0.88">SYS.SEC // NODE:0x450</text>
+      <text x="1168" y="32" text-anchor="end" fill="#00E5FF" opacity="0.8">MODE: OFFENSIVE_SEC // ONLINE</text>
+      <text x="30" y="294" fill="#8B949E" opacity="0.85">SECTOR: IN-GJ // CLEARANCE: ROOT</text>
+    </g>
+
+    <!-- Corner Targeting Brackets -->
+    <g stroke="#00FF9C" stroke-width="2" fill="none" opacity="0.85">
+      <path d="M14,34 L14,14 L34,14"/>
+      <path d="M1166,14 L1186,14 L1186,34"/>
+      <path d="M14,286 L14,306 L34,306"/>
+      <path d="M1166,306 L1186,306 L1186,286"/>
+    </g>
+
+    <!-- Subtle Scanline & Moving Cyber Sweep Overlay -->
+    <rect width="1200" height="320" fill="url(#crtLines)" opacity="0.45"/>
+    <rect x="0" y="-10" width="1200" height="4" fill="url(#scanBeam)">
+      <animate attributeName="y" values="-10;330" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Outer Neon Border -->
+    <rect x="4" y="4" width="1192" height="312" rx="12" fill="none" stroke="url(#neonBorder)" stroke-width="1.4" opacity="0.65"/>
+  </g>
+</svg>
